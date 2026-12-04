@@ -274,16 +274,23 @@ This is the latest recorded unit-test result. Tests use mocks where appropriate,
 
 ## 📸 Application Screenshots
 
-Screenshots will be added here as the application interface is finalized.
+### 1. Dashboard
 
-Suggested screenshots:
+The main workspace displays document statistics, workspace status, and recently processed PDFs.
 
-- Dashboard
-- PDF upload and processing
-- My Documents
-- AI Assistant
-- Demo Mode response
-- Live AI response with source references
+![DocuMind AI Dashboard](assets/Screenshots/Dashboard.png)
+
+### 2. My Documents
+
+Manage uploaded PDF documents and organize your searchable document library.
+
+![DocuMind AI My Documents](assets/Screenshots/My%20Documents.png)
+
+### 3. AI Assistant
+
+Ask questions about uploaded documents and explore document-based answers with source references.
+
+![DocuMind AI Assistant](assets/Screenshots/Assistance.png)
 
 ## 🎯 Project Goals
 
