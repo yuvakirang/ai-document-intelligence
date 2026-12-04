@@ -1,0 +1,445 @@
+
+/* ==========================================
+   DOCUMIND AI — PREMIUM AI WORKSPACE
+   Dark Charcoal + Violet Theme
+   ========================================== */
+
+:root {
+    --bg: #0c0e14;
+    --sidebar: #11141d;
+    --surface: #171b27;
+    --surface-hover: #202538;
+    --border: #292e40;
+
+    --primary: #9575ff;
+    --primary-hover: #aa91ff;
+    --primary-soft: rgba(149, 117, 255, 0.12);
+
+    --text: #f4f3fa;
+    --muted: #9ba3b7;
+    --success: #34d399;
+    --danger: #fb7185;
+
+    --radius: 16px;
+    --transition: 0.2s ease;
+}
+
+/* ==========================================
+   APPLICATION
+   ========================================== */
+
+.stApp {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, "Segoe UI", sans-serif;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent;
+}
+
+.block-container {
+    max-width: 1250px;
+    padding: 2.5rem 2.5rem 5rem;
+}
+
+/* ==========================================
+   SIDEBAR
+   ========================================== */
+
+section[data-testid="stSidebar"] {
+    background: var(--sidebar);
+    border-right: 1px solid var(--border);
+}
+
+section[data-testid="stSidebar"] > div {
+    padding: 1.5rem 1rem;
+}
+
+section[data-testid="stSidebar"] p,
+section[data-testid="stSidebar"] label {
+    color: var(--muted);
+}
+
+/* ==========================================
+   TYPOGRAPHY
+   ========================================== */
+
+h1, h2, h3, h4 {
+    color: var(--text) !important;
+    letter-spacing: -0.5px;
+}
+
+p, label {
+    color: var(--muted);
+}
+
+.main-title {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 750;
+    letter-spacing: -1.5px;
+    color: var(--text);
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+.section-heading {
+    color: var(--text);
+    font-size: 1.2rem;
+    font-weight: 650;
+    margin: 2rem 0 1rem;
+}
+
+/* ==========================================
+   DASHBOARD CARDS
+   ========================================== */
+
+.dashboard-card {
+    background: linear-gradient(
+        145deg,
+        #1a1e2b,
+        #151925
+    );
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.5rem;
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        background var(--transition);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-3px);
+    border-color: #6650a8;
+    background: var(--surface-hover);
+}
+
+.card-label {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+.card-value {
+    color: var(--text);
+    font-size: 1.8rem;
+    font-weight: 750;
+    margin-top: 0.4rem;
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(
+        120deg,
+        #7654e8,
+        #9875ff
+    );
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 11px;
+    padding: 0.7rem 1.2rem;
+    font-weight: 650;
+    min-height: 43px;
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        filter var(--transition);
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    color: white;
+    filter: brightness(1.12);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 22px rgba(139, 92, 246, 0.22);
+}
+
+.stButton > button:active {
+    transform: translateY(0);
+}
+
+.stButton > button:focus-visible {
+    outline: 2px solid var(--primary-hover);
+    outline-offset: 3px;
+}
+
+.stButton > button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* ==========================================
+   INPUTS
+   ========================================== */
+
+.stTextInput input,
+.stTextArea textarea,
+.stSelectbox div[data-baseweb="select"] {
+    background: var(--surface) !important;
+    color: var(--text) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 11px !important;
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+.stTextInput input:focus,
+.stTextArea textarea:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 2px var(--primary-soft);
+}
+
+/* ==========================================
+   PDF UPLOAD
+   ========================================== */
+
+[data-testid="stFileUploader"] {
+    background: var(--surface);
+    border: 1px dashed #62518e;
+    border-radius: 16px;
+    padding: 1.2rem;
+    transition:
+        border-color var(--transition),
+        background var(--transition);
+}
+
+[data-testid="stFileUploader"]:hover {
+    border-color: var(--primary);
+    background: #1c2030;
+}
+
+[data-testid="stFileUploader"] section {
+    background: transparent;
+}
+
+/* ==========================================
+   METRICS
+   ========================================== */
+
+[data-testid="stMetric"] {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1rem;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--muted);
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text);
+}
+
+/* ==========================================
+   AI ASSISTANT — CHAT LAYOUT
+   ========================================== */
+
+[data-testid="stChatMessage"] {
+    background: #171b27;
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    padding: 1.1rem 1.25rem;
+    margin-bottom: 1rem;
+    transition:
+        border-color var(--transition),
+        background var(--transition);
+}
+
+[data-testid="stChatMessage"]:hover {
+    border-color: #514477;
+}
+
+/* Assistant messages */
+
+[data-testid="stChatMessage"]:has(
+    [data-testid="chatAvatarIcon-assistant"]
+) {
+    background: linear-gradient(
+        145deg,
+        #191d2b,
+        #151925
+    );
+}
+
+/* Chat message text */
+
+[data-testid="stChatMessage"] p {
+    color: #e5e3ef;
+    line-height: 1.8;
+    font-size: 0.96rem;
+}
+
+/* Chat input container */
+
+[data-testid="stChatInput"] {
+    border: 1px solid #39334f;
+    border-radius: 16px;
+    background: #171b27;
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition);
+}
+
+[data-testid="stChatInput"]:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px var(--primary-soft);
+}
+
+[data-testid="stChatInput"] textarea {
+    background: transparent !important;
+    color: var(--text) !important;
+    border: none !important;
+    border-radius: 16px !important;
+    padding: 0.9rem 1rem;
+    font-size: 0.95rem;
+}
+
+[data-testid="stChatInput"] textarea::placeholder {
+    color: #81899c;
+}
+
+/* ==========================================
+   SOURCE REFERENCES
+   ========================================== */
+
+[data-testid="stExpander"] {
+    background: #151925;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-top: 0.6rem;
+    transition: border-color var(--transition);
+}
+
+[data-testid="stExpander"]:hover {
+    border-color: #62518e;
+}
+
+[data-testid="stExpander"] summary {
+    color: var(--primary-hover);
+    font-weight: 600;
+}
+
+/* ==========================================
+   TABS
+   ========================================== */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 1.2rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: var(--muted);
+    background: transparent;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--primary-hover) !important;
+    border-bottom-color: var(--primary) !important;
+}
+
+/* ==========================================
+   STATUS MESSAGES
+   ========================================== */
+
+[data-testid="stAlert"] {
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+/* ==========================================
+   CHECKBOX
+   ========================================== */
+
+[data-testid="stCheckbox"] label {
+    color: var(--muted);
+}
+
+/* ==========================================
+   DIVIDERS
+   ========================================== */
+
+hr {
+    border-color: var(--border);
+}
+
+/* ==========================================
+   PROGRESS
+   ========================================== */
+
+.stProgress > div > div > div {
+    background: var(--primary);
+}
+
+/* ==========================================
+   CONTAINERS
+   ========================================== */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--border);
+    border-radius: 16px;
+}
+
+/* ==========================================
+   SMOOTH INTERACTIONS
+   ========================================== */
+
+.stMarkdown,
+.stButton,
+.stTextInput,
+.stFileUploader,
+[data-testid="stMetric"] {
+    transition: all var(--transition);
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding: 1.3rem 1rem 2rem;
+    }
+
+    .main-title {
+        font-size: 2rem;
+    }
+
+    .dashboard-card {
+        padding: 1rem;
+    }
+
+    [data-testid="stChatMessage"] {
+        padding: 0.85rem;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

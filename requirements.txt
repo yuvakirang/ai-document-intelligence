@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+pypdf
+langchain
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+pytest
+langchain-chroma
+langchain-groq
